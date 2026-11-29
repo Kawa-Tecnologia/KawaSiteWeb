@@ -1,108 +1,78 @@
-/* Página Kawa Solutions — tema escuro unificado (padrão da página principal) */
+/* Página Kawa Solutions — alinhada ao padrão da home */
 
-.app-container {
+.solutions-shell section {
+    text-align: left;
+}
+
+.solutions-lead {
+    color: var(--kawa-text-muted);
+    line-height: 1.7;
+    margin: 4px 0 0;
+    max-width: 640px;
+}
+
+.solutions-services-grid {
+    margin-bottom: 8px;
+}
+
+.solutions-steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.solutions-step__n {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--kawa-accent-sky);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+}
+
+.solutions-testimonials {
+    margin-bottom: 28px;
+}
+
+.solutions-testimonials .section-heading {
+    margin-bottom: 16px;
+}
+
+.solutions-quote {
+    margin: 0 0 16px;
+    color: var(--kawa-text-muted);
+    line-height: 1.7;
+}
+
+.solutions-quote__author {
     display: flex;
     flex-direction: column;
-    align-items: center;
-}
-
-.main-content-solution {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-top: 20px;
-}
-
-/* Hero da Kawa Solutions — mantém o gradiente de marca sobre o tema escuro */
-.solutions-hero {
-    background: linear-gradient(135deg, rgba(15, 23, 42, 0.92) 0%, rgba(37, 99, 235, 0.55) 100%);
+    gap: 2px;
+    margin: 0;
     color: #fff;
-    padding: 56px 24px;
-    border-radius: 28px;
-    border: 1px solid var(--kawa-border-accent);
-    margin: 24px 0;
-    box-shadow: 0 18px 45px rgba(37, 99, 235, 0.22);
-    backdrop-filter: blur(14px);
 }
 
-.solutions-hero__content {
-    max-width: 780px;
-    margin: 0 auto;
-    text-align: center;
+.solutions-quote__author span {
+    color: var(--kawa-accent-text);
+    font-size: 0.85rem;
 }
 
-.solutions-hero__badge {
-    display: inline-block;
-    padding: 8px 12px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.14);
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    margin-bottom: 14px;
+.solutions-request {
+    margin-bottom: 12px;
 }
 
-.solutions-hero h1 {
-    font-size: clamp(2rem, 3vw, 2.8rem);
-    margin: 0 0 12px;
+.solutions-request .container-request {
+    height: auto;
 }
 
-.solutions-hero p {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 1.05rem;
-    line-height: 1.7;
-    margin: 0 auto 24px;
+@media screen and (max-width: 900px) {
+    .solutions-steps {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
-.solutions-hero__actions {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.solutions-hero__primary,
-.solutions-hero__secondary {
-    padding: 12px 18px;
-    border-radius: 999px;
-    text-decoration: none;
-    font-weight: 700;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.solutions-hero__primary {
-    background: var(--kawa-gradient-cta);
-    color: #fff;
-    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
-}
-
-.solutions-hero__secondary {
-    background: rgba(255, 255, 255, 0.12);
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-
-.solutions-hero__primary:hover,
-.solutions-hero__secondary:hover {
-    transform: translateY(-2px);
-}
-
-/* Chamada central de solicitação */
-.solutions-cta-wrap {
-    text-align: center;
-    margin: 20px 0;
-}
-
-/* Painel que agrupa o formulário e as avaliações — mesmo padrão de .panel */
-.section-box-solutions {
-    margin-bottom: 24px;
-}
-
-@media screen and (max-width: 1000px) {
-    .section-box-solutions {
-        overflow: hidden;
+@media screen and (max-width: 600px) {
+    .solutions-steps {
+        grid-template-columns: 1fr;
     }
 }

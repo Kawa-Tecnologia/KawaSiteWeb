@@ -2,23 +2,15 @@ import React from 'react'
 import HeaderPrincipal from '../../components/HeaderPrincipal'
 import Header from './Header'
 import ServicesSection from './Services'
+import Testimonials from './Testimonials'
 import Footer from '../../components/Footer'
 import RequestDevs from './RequestDevs'
-import '../../assets/styles/AppSolutions.css'
-import LeftContainer from './LeftContainer'
-import RightContainer from './RightContainer'
-import { useNavigate } from 'react-router-dom'
 import Seo from '../../components/Seo'
-import { useMediaQuery } from 'react-responsive'
+import '../../assets/styles/App.css'
+import '../../assets/styles/AppSolutions.css'
+import '../../assets/styles/RequestDevs.css'
 
 const AppSolutions = () => {
-  const navigate = useNavigate()
-
-  const handleCadastroClick = () => {
-    navigate('/request-devs')
-  }
-  const isMobile = useMediaQuery({ maxWidth: 768 })
-
   return (
     <div className='page-shell solutions-shell'>
       <Seo
@@ -27,62 +19,15 @@ const AppSolutions = () => {
         path='/solutions'
       />
       <HeaderPrincipal />
-      {!isMobile ? (
-        <div className='App solutions-page'>
-          <main className='page-main'>
-            <Header />
-            <ServicesSection />
-            <p className='solutions-cta-wrap'>
-              <button onClick={handleCadastroClick} className='cta-button'>
-                Solicitar atendimento
-              </button>
-            </p>
-
-            <section className='panel section-box-solutions'>
-              <div className='container-wrapper'>
-                <div className='right-container-request-dev'>
-                  <RightContainer />
-                </div>
-                <div className='center-container-request-dev'>
-                  <RequestDevs heading='h2' />
-                </div>
-                <div className='left-container-request-dev'>
-                  <LeftContainer />
-                </div>
-              </div>
-            </section>
-          </main>
-          <Footer />
-        </div>
-      ) : (
-        <div className='App solutions-page'>
-          <main className='page-main'>
-            <Header />
-            <p className='solutions-cta-wrap'>
-              <button onClick={handleCadastroClick} className='cta-button'>
-                Solicitar atendimento
-              </button>
-            </p>
-
-            <section className='panel section-box-solutions'>
-              <div className='container-wrapper'>
-                <div className='center-container-request-dev'>
-                  <RequestDevs heading='h2' />
-                </div>
-              </div>
-            </section>
-            <ServicesSection />
-            <section className='panel section-box-solutions'>
-              <div className='container-wrapper'>
-                <div className='left-container-request-dev'>
-                  <LeftContainer />
-                </div>
-              </div>
-            </section>
-          </main>
-          <Footer />
-        </div>
-      )}
+      <main className='page-main'>
+        <Header />
+        <ServicesSection />
+        <Testimonials />
+        <section id='request' className='panel solutions-request'>
+          <RequestDevs heading='h2' />
+        </section>
+      </main>
+      <Footer />
     </div>
   )
 }
