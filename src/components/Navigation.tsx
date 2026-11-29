@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
-import ContactButton from './Whatsapp'
+import SocialLinks from './SocialLinks'
 import '../assets/styles/Navigation.css' 
 
 // Links internos usam <Link> do react-router para navegação SPA
@@ -35,7 +35,7 @@ const Navigation: React.FC = () => {
           </Link>
         </li>
         <li className='nav-item'>
-          <ContactButton />
+          <SocialLinks />
         </li>
       </ul>
     </nav>

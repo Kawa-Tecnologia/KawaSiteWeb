@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
-import EmailButton from './Mail'
+import SocialLinks from './SocialLinks'
 import '../assets/styles/NavigationDevs.css'
 
 const NavigationDev: React.FC = () => {
@@ -27,7 +27,7 @@ const NavigationDev: React.FC = () => {
           </Link>
         </li>
         <li className='nav-item'>
-          <EmailButton />
+          <SocialLinks />
         </li>
       </ul>
     </nav>

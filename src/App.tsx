@@ -5,6 +5,7 @@ import './assets/styles/App.css'
 import HeaderPrincipal from './components/HeaderPrincipal'
 import Footer from './components/Footer'
 import Seo from './components/Seo'
+import SocialLinks from './components/SocialLinks'
 
 const App: React.FC = () => {
   const navigate = useNavigate()
@@ -160,7 +161,7 @@ const App: React.FC = () => {
             </article>
             <article className='about-card'>
               <h2>Contato</h2>
-              <p>Entre em contato conosco pelo Whatsapp: (11) 91428-7025.</p>
+              <SocialLinks />
               <p>Estamos prontos para transformar a sua próxima ideia em realidade.</p>
             </article>
           </div>

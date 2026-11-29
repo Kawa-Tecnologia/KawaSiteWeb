@@ -1,0 +1,43 @@
+.nav-social {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.nav-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #e2e8f0;
+    font-size: 1.3rem;
+    padding: 8px;
+    border-radius: 999px;
+    line-height: 0;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-social-link:hover {
+    background: rgba(125, 211, 252, 0.12);
+    transform: translateY(-1px);
+}
+
+.nav-social-link.whatsapp:hover {
+    color: #25d366;
+}
+
+.nav-social-link.instagram:hover {
+    color: #e4405f;
+}
+
+.nav-social-link.email:hover {
+    color: #7dd3fc;
+}
+
+.about-card .nav-social {
+    margin: 4px 0 10px;
+}
+
+.about-card .nav-social-link {
+    font-size: 1.55rem;
+    padding: 6px;
+}

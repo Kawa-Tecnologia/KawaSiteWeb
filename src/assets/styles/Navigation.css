@@ -48,9 +48,12 @@
         border-radius: 14px;
     }
 
-    .nav-open .nav-list,
+    .nav-open .nav-list {
+        display: flex;
+    }
+
     .nav-toggle {
-        display: block
+        display: block;
     }
 
     .nav-toggle {
