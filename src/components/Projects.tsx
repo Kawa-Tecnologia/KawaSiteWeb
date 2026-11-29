@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import '../assets/styles/Project.css'
 import axios from 'axios'
 import Pagination from './PaginationProps'
+import { useToast } from '../contexts/ToastContext'
 
 interface Project {
   id: number
@@ -14,6 +15,7 @@ interface Project {
 }
 
 const ProjectsPage: React.FC = () => {
+  const toast = useToast()
   const [projects, setProjects] = useState<Project[]>([])
   const [searchTerm, setSearchTerm] = useState<string>('')
   const [currentPage, setCurrentPage] = useState<number>(1)
@@ -80,7 +82,7 @@ const ProjectsPage: React.FC = () => {
       console.log(error)
     }
 
-    alert('Projeto Criado')
+    toast.success('Projeto criado com sucesso!', 'Projeto Criado')
   }
   const closeModal = () => {
     setShowModal(false)
