@@ -26,7 +26,7 @@ const Navigation: React.FC = () => {
         </li>
         <li className='nav-item'>
           <Link to='/' className='nav-link'>
-            Pagina Principal
+            Página Principal
           </Link>
         </li>
         <li className='nav-item'>

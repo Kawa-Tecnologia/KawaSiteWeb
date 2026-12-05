@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import { Helmet } from 'react-helmet-async'
 
-export const SITE = 'https://kawa-site-web-ten.vercel.app'
+export const SITE = 'https://www.kawatecnologia.com.br'
 
 type SeoProps = {
   title: string
